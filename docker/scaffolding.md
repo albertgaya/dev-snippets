@@ -40,13 +40,6 @@ docker run --rm -it \
   create-project laravel/laravel my-laravel-app --no-install --no-scripts
 ```
 
-After running `composer install` in the project, finish the setup:
-
-```bash
-cp .env.example .env
-php artisan key:generate
-```
-
 ## Flags
 
 | Flag                             | Why                                                     |
