@@ -5,9 +5,10 @@ enough explanation to remember why each one works.
 
 ## Contents
 
-| Topic  | File                                        | Covers                                      |
-| ------ | ------------------------------------------- | ------------------------------------------- |
+| Topic  | File                                         | Covers                                     |
+| ------ | -------------------------------------------- | ------------------------------------------ |
 | Docker | [Project scaffolding](docker/scaffolding.md) | Create Next.js, Vite, and Laravel projects |
+| Shell  | [Swap file](shell/swap.md)                   | Add, tune, and remove swap on Linux        |
 
 ### Planned
 
